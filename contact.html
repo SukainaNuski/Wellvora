@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Get in touch with Wellvora - Contact us and find answers to frequently asked questions">
+    <title>Contact Us - Wellvora</title>
+
+    <link rel="icon" type="image/png" href="images/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#4CAF50" />
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"></span>
+                <span>Wellvora</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+                <li><a href="calculator.html" class="nav-link">Calculator</a></li>
+                <li><a href="workout.html" class="nav-link">Workout</a></li>
+                <li><a href="mindfulness.html" class="nav-link">Mindfulness</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <button class="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you! Send us your questions or feedback</p>
+        </div>
+    </section>
+
+
+    <section class="container">
+        <div class="contact-grid">
+
+            <div class="contact-form-section">
+                <h2>Send Us a Message</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Your Name *</label>
+                        <input type="text" id="name" class="form-input" required minlength="2">
+                        <span class="error-message">Please enter your name (at least 2 characters)</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" class="form-label">Your Email *</label>
+                        <input type="email" id="email" class="form-input" required>
+                        <span class="error-message">Please enter a valid email address</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject" class="form-label">Subject *</label>
+                        <input type="text" id="subject" class="form-input" required minlength="5">
+                        <span class="error-message">Please enter a subject (at least 5 characters)</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message *</label>
+                        <textarea id="message" class="form-textarea" required minlength="10"></textarea>
+                        <span class="error-message">Please enter your message (at least 10 characters)</span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                </form>
+            </div>
+
+
+            <div class="contact-info-section">
+                <h2>Get In Touch</h2>
+                <div class="contact-info-card">
+                    <div class="info-item">
+                        <div class="info-icon"></div>
+                        <div class="info-content">
+                            <h3>Address</h3>
+                            <p>20/17, Jayanthi Place,<br>Gangarama Rd,<br>Boralesgamuwa 10290</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon"></div>
+                        <div class="info-content">
+                            <h3>Email</h3>
+                            <p><a href="mailto:info@wellvora.com">info@wellvora.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon"></div>
+                        <div class="info-content">
+                            <h3>Phone</h3>
+                            <p><a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon"></div>
+                        <div class="info-content">
+                            <h3>Hours</h3>
+                            <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM<br>Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="map-container">
+                    <h3>Our Location</h3>
+                    <div class="map-placeholder">
+                        <div class="static-map">
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="container">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>What is Wellvora Wellness?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Wellvora is a comprehensive wellness platform that helps you achieve a healthier lifestyle
+                        through balanced nutrition, regular exercise, and mindfulness practices. We provide recipes,
+                        workout plans, nutrition calculators, and meditation tools - all free and accessible.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Are the recipes suitable for beginners?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Absolutely! Our recipes are designed for all skill levels. Each recipe includes detailed
+                        step-by-step instructions, ingredient lists, and cooking times. We focus on simple, healthy
+                        meals that anyone can prepare.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>How accurate is the calorie calculator?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Our calculator uses the Mifflin-St Jeor equation, which is one of the most accurate formulas for
+                        calculating BMR and TDEE. However, individual metabolism varies, so use the results as a
+                        guideline and adjust based on your personal experience and goals.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Can I use the workout generator without equipment?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes! Our workout generator includes bodyweight exercises that require no equipment. Simply select
+                        "No Equipment" when generating your workout, and you'll receive effective exercises you can do
+                        anywhere.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>How do I track my mindfulness progress?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>The mindfulness page automatically tracks your completed meditation sessions using your browser's
+                        local storage. You can see your total sessions, total minutes meditated, and your current streak
+                        on the progress dashboard.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Is my data saved when I use the website?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>We use your browser's local storage to save your preferences, saved recipes, calculator results,
+                        and mindfulness progress. This data stays on your device and is not sent to any server. You can
+                        clear it anytime through your browser settings.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Can I suggest new recipes or features?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>We'd love to hear your suggestions! Use the contact form above to send us your ideas for new
+                        recipes, features, or improvements. We review all feedback and regularly update the website
+                        based on user suggestions.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Is Wellvora available as a mobile app?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Wellvora is a Progressive Web App (PWA), which means you can install it on your mobile device
+                        directly from your browser. On mobile, tap the "Add to Home Screen" option to install it like a
+                        native app for quick access.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Wellvora</h3>
+                <p style="color: rgba(255, 255, 255, 0.8); line-height: 1.8;">
+                    Wellvora is your trusted partner in achieving a healthier lifestyle through balanced nutrition,
+                    regular exercise, and mindfulness practices.
+                </p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <div class="footer-links">
+                    <a href="index.html" class="footer-link">Home</a>
+                    <a href="recipes.html" class="footer-link">Recipes</a>
+                    <a href="calculator.html" class="footer-link">Calculator</a>
+                    <a href="workout.html" class="footer-link">Workout</a>
+                    <a href="mindfulness.html" class="footer-link">Mindfulness</a>
+                    <a href="contact.html" class="footer-link">Contact</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Newsletter</h3>
+                <p style="color: rgba(255, 255, 255, 0.8); margin-bottom: 1rem;">
+                    Subscribe to get weekly health tips and recipes!
+                </p>
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Your email" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Wellvora Wellness. All rights reserved. | Designed for healthy living</p>
+        </div>
+    </footer>
+
+
+    <script src="js/common.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+
+</html>

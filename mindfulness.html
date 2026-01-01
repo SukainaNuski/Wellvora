@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Practice mindfulness, meditation, and breathing exercises for mental wellness">
+    <title>Mindfulness - Wellvora</title>
+
+    <link rel="icon" type="image/png" href="images/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#4CAF50" />
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/mindfulness.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"></span>
+                <span>Wellvora</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+                <li><a href="calculator.html" class="nav-link">Calculator</a></li>
+                <li><a href="workout.html" class="nav-link">Workout</a></li>
+                <li><a href="mindfulness.html" class="nav-link">Mindfulness</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <button class="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Mindfulness & Meditation</h1>
+            <p>Find peace and balance through breathing exercises and meditation</p>
+        </div>
+    </section>
+
+
+    <section class="container">
+        <h2 class="section-title">Guided Breathing Exercise</h2>
+        <div class="breathing-container">
+            <div class="breathing-circle" id="breathingCircle">
+                <div class="breathing-text" id="breathingText">Click to Start</div>
+            </div>
+            <div class="breathing-controls">
+                <button class="btn btn-primary" id="startBreathingBtn">Start Breathing</button>
+                <button class="btn btn-secondary" id="stopBreathingBtn">Stop</button>
+            </div>
+            <p class="breathing-instructions">
+                Follow the circle: Breathe in as it expands, hold, then breathe out as it contracts.
+                This 4-7-8 technique helps reduce stress and anxiety.
+            </p>
+        </div>
+    </section>
+
+
+    <section class="container">
+        <h2 class="section-title">Meditation Timer</h2>
+        <div class="meditation-timer-container">
+            <div class="timer-presets">
+                <button class="preset-btn" data-minutes="5">5 min</button>
+                <button class="preset-btn" data-minutes="10">10 min</button>
+                <button class="preset-btn" data-minutes="15">15 min</button>
+                <button class="preset-btn" data-minutes="20">20 min</button>
+                <button class="preset-btn" data-minutes="25">25 min (Pomodoro)</button>
+            </div>
+
+            <div class="meditation-display">
+                <div class="meditation-time" id="meditationTime">05:00</div>
+                <div class="meditation-controls">
+                    <button class="btn btn-primary" id="startMeditationBtn">Start</button>
+                    <button class="btn btn-secondary" id="pauseMeditationBtn">Pause</button>
+                    <button class="btn btn-outline" id="resetMeditationBtn">Reset</button>
+                </div>
+            </div>
+
+            <div class="session-stats">
+                <h3>Your Progress</h3>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-value" id="totalSessions">0</div>
+                        <div class="stat-label">Total Sessions</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="totalMinutes">0</div>
+                        <div class="stat-label">Total Minutes</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="currentStreak">0</div>
+                        <div class="stat-label">Day Streak</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="container">
+        <h2 class="section-title">Ambient Sounds</h2>
+        <div class="sounds-container">
+            <div class="sound-card">
+                <div class="sound-icon">🌧️</div>
+                <h3>Rain</h3>
+                <button class="sound-toggle-btn" data-sound="rain">Play</button>
+            </div>
+
+            <div class="sound-card">
+                <div class="sound-icon">🌊</div>
+                <h3>Ocean Waves</h3>
+                <button class="sound-toggle-btn" data-sound="ocean">Play</button>
+            </div>
+
+            <div class="sound-card">
+                <div class="sound-icon">🌲</div>
+                <h3>Forest</h3>
+                <button class="sound-toggle-btn" data-sound="forest">Play</button>
+            </div>
+
+            <div class="sound-card">
+                <div class="sound-icon">🔥</div>
+                <h3>Fireplace</h3>
+                <button class="sound-toggle-btn" data-sound="fire">Play</button>
+            </div>
+        </div>
+        <p class="sound-note">Note: Ambient sounds use synthesized audio. For best experience, use headphones.</p>
+    </section>
+
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Wellvora</h3>
+                <p style="color: rgba(255, 255, 255, 0.8); line-height: 1.8;">
+                    Wellvora is your trusted partner in achieving a healthier lifestyle through balanced nutrition,
+                    regular exercise, and mindfulness practices.
+                </p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <div class="footer-links">
+                    <a href="index.html" class="footer-link">Home</a>
+                    <a href="recipes.html" class="footer-link">Recipes</a>
+                    <a href="calculator.html" class="footer-link">Calculator</a>
+                    <a href="workout.html" class="footer-link">Workout</a>
+                    <a href="mindfulness.html" class="footer-link">Mindfulness</a>
+                    <a href="contact.html" class="footer-link">Contact</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Newsletter</h3>
+                <p style="color: rgba(255, 255, 255, 0.8); margin-bottom: 1rem;">
+                    Subscribe to get weekly health tips and recipes!
+                </p>
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Your email" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Wellvora Wellness. All rights reserved. | Designed for healthy living</p>
+        </div>
+    </footer>
+
+
+    <script src="js/common.js"></script>
+    <script src="js/mindfulness.js"></script>
+</body>
+
+</html>

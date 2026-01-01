@@ -1,0 +1,274 @@
+.page-header {
+    background: linear-gradient(135deg, #4CAF50, #2E7D32);
+    color: white;
+    text-align: center;
+    padding: 60px 0 50px 0;
+    margin-bottom: 50px;
+}
+
+.page-header h1 {
+    color: white;
+    font-size: 48px;
+    margin-bottom: 8px;
+}
+
+.page-header p {
+    color: white;
+    font-size: 20px;
+}
+
+.search-filter-container {
+    margin-bottom: 30px;
+}
+
+.search-box {
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    background-color: white;
+    color: #1B5E20;
+    border: 2px solid #E0E0E0;
+    border-radius: 10px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.filter-btn:hover {
+    border-color: #4CAF50;
+    color: #4CAF50;
+}
+
+.filter-btn.active {
+    background-color: #4CAF50;
+    color: white;
+    border-color: #4CAF50;
+}
+
+.recipes-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.recipe-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+
+.recipe-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.recipe-card-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.recipe-card-content {
+    padding: 25px;
+}
+
+.recipe-card-title {
+    font-size: 22px;
+    margin-bottom: 8px;
+    color: #1B5E20;
+}
+
+.recipe-card-description {
+    color: #555555;
+    font-size: 15px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.recipe-card-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #E0E0E0;
+}
+
+.recipe-card-category {
+    background-color: #81C784;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.recipe-card-time {
+    color: #757575;
+    font-size: 14px;
+}
+
+.modal-recipe-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.recipe-details h3 {
+    color: #1B5E20;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.recipe-meta {
+    display: flex;
+    gap: 30px;
+    margin: 25px 0;
+    padding: 15px;
+    background-color: #F5F9F5;
+    border-radius: 10px;
+    flex-wrap: wrap;
+}
+
+.meta-item {
+    font-size: 16px;
+    color: #1B5E20;
+    font-weight: 500;
+}
+
+.ingredients-list {
+    list-style: none;
+    padding: 0;
+}
+
+.ingredients-list li {
+    padding: 10px 0;
+    padding-left: 25px;
+    position: relative;
+    color: #555555;
+    border-bottom: 1px solid #E0E0E0;
+}
+
+.ingredients-list li:last-child {
+    border-bottom: none;
+}
+
+.ingredients-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #4CAF50;
+    font-weight: bold;
+}
+
+.instructions-list {
+    padding-left: 25px;
+}
+
+.instructions-list li {
+    padding: 15px 0;
+    color: #555555;
+    line-height: 1.8;
+    border-bottom: 1px solid #E0E0E0;
+}
+
+.instructions-list li:last-child {
+    border-bottom: none;
+}
+
+.nutrition-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0 30px 0;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.nutrition-table thead {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.nutrition-table th {
+    padding: 15px;
+    text-align: left;
+}
+
+.nutrition-table td {
+    padding: 15px;
+    text-align: left;
+}
+
+.nutrition-table tbody tr {
+    border-bottom: 1px solid #E0E0E0;
+}
+
+.nutrition-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.nutrition-table tbody tr:hover {
+    background-color: #F5F9F5;
+}
+
+.no-results {
+    text-align: center;
+    padding: 50px;
+    color: #555555;
+}
+
+.no-results h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+    .page-header h1 {
+        font-size: 40px;
+    }
+
+    .recipes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-buttons {
+        gap: 8px;
+    }
+
+    .filter-btn {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+
+    .recipe-meta {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .modal-recipe-image {
+        height: 200px;
+    }
+}

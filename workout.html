@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Generate personalized workout plans based on your goals and equipment">
+    <title>Workout Generator - Wellvora</title>
+
+    <link rel="icon" type="image/png" href="images/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#4CAF50" />
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/workout.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"></span>
+                <span>Wellvora</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+                <li><a href="calculator.html" class="nav-link">Calculator</a></li>
+                <li><a href="workout.html" class="nav-link">Workout</a></li>
+                <li><a href="mindfulness.html" class="nav-link">Mindfulness</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <button class="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Workout Generator</h1>
+            <p>Get a personalized workout plan based on your preferences</p>
+        </div>
+    </section>
+
+
+    <section class="container">
+        <div class="workout-container">
+            <div class="workout-form-section">
+                <h2>Customize Your Workout</h2>
+                <form id="workoutForm">
+                    <div class="form-group">
+                        <label class="form-label">Target Body Part</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="bodyPart" value="arms"> Arms
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="bodyPart" value="legs"> Legs
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="bodyPart" value="chest"> Chest
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="bodyPart" value="back"> Back
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="bodyPart" value="core"> Core
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="bodyPart" value="fullbody"> Full Body
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Available Equipment</label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="equipment" value="none"> No Equipment
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="equipment" value="dumbbells"> Dumbbells
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="equipment" value="resistance-bands"> Resistance Bands
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="equipment" value="kettlebell"> Kettlebell
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="equipment" value="barbell"> Barbell
+                            </label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large">Generate Workout</button>
+                </form>
+            </div>
+
+            <div class="workout-plan-section hidden" id="workoutPlan">
+                <h2>Your Workout Plan</h2>
+                <div id="workoutExercises">
+
+                </div>
+                <button class="btn btn-secondary" id="generateNewBtn">Generate New Workout</button>
+            </div>
+        </div>
+    </section>
+
+
+    <div class="modal" id="timerModal">
+        <div class="modal-content timer-modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title" id="timerExerciseName">Exercise</h2>
+                <button class="modal-close" id="closeTimer" aria-label="Close timer">&times;</button>
+            </div>
+            <div class="modal-body timer-body">
+                <div class="timer-display" id="timerDisplay">00:00</div>
+                <div class="timer-controls">
+                    <button class="btn btn-primary" id="startTimerBtn">Start</button>
+                    <button class="btn btn-secondary" id="pauseTimerBtn">Pause</button>
+                    <button class="btn btn-outline" id="resetTimerBtn">Reset</button>
+                </div>
+                <div class="timer-animation" id="timerAnimation">
+                    <div class="pulse-ring"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Wellvora</h3>
+                <p style="color: rgba(255, 255, 255, 0.8); line-height: 1.8;">
+                    Wellvora is your trusted partner in achieving a healthier lifestyle through balanced nutrition,
+                    regular exercise, and mindfulness practices.
+                </p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <div class="footer-links">
+                    <a href="index.html" class="footer-link">Home</a>
+                    <a href="recipes.html" class="footer-link">Recipes</a>
+                    <a href="calculator.html" class="footer-link">Calculator</a>
+                    <a href="workout.html" class="footer-link">Workout</a>
+                    <a href="mindfulness.html" class="footer-link">Mindfulness</a>
+                    <a href="contact.html" class="footer-link">Contact</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Newsletter</h3>
+                <p style="color: rgba(255, 255, 255, 0.8); margin-bottom: 1rem;">
+                    Subscribe to get weekly health tips and recipes!
+                </p>
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Your email" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Wellvora Wellness. All rights reserved. | Designed for healthy living</p>
+        </div>
+    </footer>
+
+
+    <script src="js/common.js"></script>
+    <script src="js/workout.js"></script>
+</body>
+
+</html>

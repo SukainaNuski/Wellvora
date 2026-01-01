@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover healthy and delicious recipes for a balanced lifestyle">
+    <title>Healthy Recipes - Wellvora</title>
+
+    <link rel="icon" type="image/png" href="images/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#4CAF50" />
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/recipes.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"></span>
+                <span>Wellvora</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="recipes.html" class="nav-link">Recipes</a></li>
+                <li><a href="calculator.html" class="nav-link">Calculator</a></li>
+                <li><a href="workout.html" class="nav-link">Workout</a></li>
+                <li><a href="mindfulness.html" class="nav-link">Mindfulness</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
+            <button class="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Healthy Recipes</h1>
+            <p>Discover delicious and nutritious recipes for every meal</p>
+        </div>
+    </section>
+
+
+    <section class="container">
+        <div class="search-filter-container">
+            <div class="search-box">
+                <input type="text" id="searchInput" class="form-input" placeholder="Search recipes by name...">
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="breakfast">Breakfast</button>
+                <button class="filter-btn" data-category="lunch">Lunch</button>
+                <button class="filter-btn" data-category="dinner">Dinner</button>
+                <button class="filter-btn" data-category="snack">Snacks</button>
+                <button class="filter-btn" data-category="smoothie">Smoothies</button>
+            </div>
+        </div>
+
+
+        <div class="recipes-grid" id="recipesGrid">
+
+        </div>
+    </section>
+
+
+    <div class="modal" id="recipeModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title" id="modalRecipeTitle">Recipe Name</h2>
+                <button class="modal-close" id="closeModal" aria-label="Close modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <img src="" alt="" id="modalRecipeImage" class="modal-recipe-image">
+
+                <div class="recipe-details">
+                    <p id="modalRecipeDescription"></p>
+
+                    <div class="recipe-meta">
+                        <span class="meta-item"><span id="modalPrepTime"></span></span>
+                        <span class="meta-item"><span id="modalCalories"></span> cal</span>
+                        <span class="meta-item"><span id="modalServings"></span> servings</span>
+                    </div>
+
+                    <h3>Ingredients</h3>
+                    <ul class="ingredients-list" id="modalIngredients">
+
+                    </ul>
+
+                    <h3>Instructions</h3>
+                    <ol class="instructions-list" id="modalInstructions">
+
+                    </ol>
+
+                    <h3>Nutrition Information</h3>
+                    <table class="nutrition-table">
+                        <thead>
+                            <tr>
+                                <th>Nutrient</th>
+                                <th>Amount</th>
+                                <th>% Daily Value</th>
+                            </tr>
+                        </thead>
+                        <tbody id="modalNutrition">
+
+                        </tbody>
+                    </table>
+
+                    <button class="btn btn-primary" id="saveRecipeBtn">Save Recipe</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Wellvora</h3>
+                <p style="color: rgba(255, 255, 255, 0.8); line-height: 1.8;">
+                    Wellvora is your trusted partner in achieving a healthier lifestyle through balanced nutrition,
+                    regular exercise, and mindfulness practices.
+                </p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <div class="footer-links">
+                    <a href="index.html" class="footer-link">Home</a>
+                    <a href="recipes.html" class="footer-link">Recipes</a>
+                    <a href="calculator.html" class="footer-link">Calculator</a>
+                    <a href="workout.html" class="footer-link">Workout</a>
+                    <a href="mindfulness.html" class="footer-link">Mindfulness</a>
+                    <a href="contact.html" class="footer-link">Contact</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Newsletter</h3>
+                <p style="color: rgba(255, 255, 255, 0.8); margin-bottom: 1rem;">
+                    Subscribe to get weekly health tips and recipes!
+                </p>
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Your email" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Wellvora Wellness. All rights reserved. | Designed for healthy living</p>
+        </div>
+    </footer>
+
+
+    <script src="js/common.js"></script>
+    <script src="js/recipes.js"></script>
+</body>
+
+</html>
